@@ -1,0 +1,33 @@
+{
+  "name": "kenkidb-specs-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and MIT dataset for mini-excavator and plate compactor specs, rubber track sizes, bucket pins, and 350 kg kei-truck / dump truck loading checks.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data": "./data/kenki-specs.json"
+  },
+  "bin": {
+    "kenki": "./bin/kenki.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "keywords": [
+    "excavator",
+    "mini-excavator",
+    "compactor",
+    "rammer",
+    "kei-truck",
+    "kubota",
+    "yanmar",
+    "komatsu",
+    "rubber-track",
+    "bucket-pin"
+  ]
+}
